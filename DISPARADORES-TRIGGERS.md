@@ -7,3 +7,5 @@ BEFORE checan lógica antes de la **operación**, en su mayoría son para valida
 AFTER  realizan la operación y después checa la lógica, en su mayoría son para automatizar
 
 **operación** insert, update
+
+Disparadores de tipo After comúnmente se usan para automatizar tareas
